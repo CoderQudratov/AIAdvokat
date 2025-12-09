@@ -1,0 +1,8 @@
+{
+  "name": "LegalAI - O'zbek Huquqiy Maslahatchi",
+  "description": "Uzbekistan-specific AI legal advisor for contract analysis, document preparation, and legal advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
